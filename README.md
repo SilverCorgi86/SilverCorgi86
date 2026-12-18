@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm SilverCorgi86
 
-<!--
-**SilverCorgi86/SilverCorgi86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Exploring functional programming
 
-Here are some ideas to get you started:
+Hello. Test automation engineer, Python, Go & Rust enjoyer. Speaks Vietnamese, Dutch & a bit of Korean. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `C#` · `TypeScript, React & Node.js` · `Kotlin` · `TypeScript & React` · `Bash` · `JavaScript & Node.js` · `Go & Docker`
+
+**Off the clock:** I enjoy reading other people's dotfiles.
+
+**Quick intro:** Software developer · TypeScript & Node.js.
+
+**Beyond code:** Enjoys martial arts and podcasts. Usually outside when the weather cooperates.
+
+**Things I'm into:** Linux, testing and type systems
